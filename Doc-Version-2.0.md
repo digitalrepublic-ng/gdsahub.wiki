@@ -1,7 +1,7 @@
-####Welcome to Frankinator 2 Wiki
+# Welcome to Frankinator 2 Wiki
 
 ### GCP Server Payments
-#####Follow these steps below:
+##### Follow these steps below:
 
 - Go to http://console.cloud.google.com/
 
@@ -22,7 +22,7 @@
 - Click on 'MAKE A PAYMENT' to finish.
 
 ### Domain(http://www.gdsahub.com) Payments/Renewal
-######Follow these steps below:
+###### Follow these steps below:
 - Go to http://www.godaddy.com
 
 - Login with:
@@ -47,16 +47,16 @@
 - Select 'Compute Engine' then select VM instances
 - Under the 'Connect' column click on SSH to access the console
 
-######Start Web Server:
+###### Start Web Server:
 - /opt/wildfly12/bin/standalone.sh -b 0.0.0.0 -bmanagement 0.0.0.0 &
-######Start Web Server:
+###### Start Web Server:
 - /opt/wildfly12/bin/standalone.sh -b 0.0.0.0 -bmanagement 0.0.0.0 &
-######Restart Web Server:
+###### Restart Web Server:
 - /opt/wildfly12/bin/jboss-cli.sh --connect command=:reload
-######Shut down Web Server:
+###### Shut down Web Server:
 - /opt/wildfly12/bin/jboss-cli.sh --connect command=:shutdown
 
-######Free up disk space:
+###### Free up disk space:
 - sudo find /tmp -name "*.JPG" -delete
 - sudo find /tmp -name "*.JPEG" -delete
 - sudo find /tmp -name "*.PNG" -delete
