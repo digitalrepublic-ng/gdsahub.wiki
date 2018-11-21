@@ -7,7 +7,7 @@
 
 - Login with:
 	username: frankinator2.4ds@gmail.com
-	password: ds1admin;
+	password: *****
 
 - Goto to top left caret and click on 'Billing'
 
@@ -27,7 +27,7 @@
 
 - Login with:
 	username: frankinator2
-	password: Ds1admin;
+	password: *****
 
 ### Frankinator Email
 `Please note that this mail is tied to the server and thus should be monitord for updates`
@@ -35,14 +35,14 @@
 
 - Login with:
 	username: frankinator2.4ds@gmail.com
-	password: ds1admin;
+	password: *****
 	
 ### GCP Console Management
 - Go to http://console.cloud.google.com/
 
 - Login with:
 	username: frankinator2.4ds@gmail.com
-	password: ds1admin;
+	password: *****
 - Click on the caret/menu at the top left menu
 - Select 'Compute Engine' then select VM instances
 - Under the 'Connect' column click on SSH to access the console
