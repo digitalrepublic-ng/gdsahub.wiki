@@ -7,6 +7,7 @@
 
 - Login with:
 	username: frankinator2.4ds@gmail.com
+
 	password: *****
 
 - Goto to top left caret and click on 'Billing'
@@ -27,6 +28,7 @@
 
 - Login with:
 	username: frankinator2
+
 	password: *****
 
 ### Frankinator Email
@@ -35,6 +37,7 @@
 
 - Login with:
 	username: frankinator2.4ds@gmail.com
+
 	password: *****
 	
 ### GCP Console Management
@@ -42,6 +45,7 @@
 
 - Login with:
 	username: frankinator2.4ds@gmail.com
+
 	password: *****
 - Click on the caret/menu at the top left menu
 - Select 'Compute Engine' then select VM instances
