@@ -52,8 +52,13 @@
 
 	password: *****
 - Click on the caret/menu at the top left menu
+
+###### Access Web instance:
 - Select 'Compute Engine' then select VM instances
 - Under the 'Connect' column click on SSH to access the console
+
+###### Access database instance:
+- Select 'SQL' then select db instance
 
 ###### Start Web Server:
 - /opt/wildfly12/bin/standalone.sh -b 0.0.0.0 -bmanagement 0.0.0.0 &
