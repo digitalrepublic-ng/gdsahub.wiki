@@ -6,6 +6,7 @@
 - Go to http://console.cloud.google.com/
 
 - Login with:
+
 	username: frankinator2.4ds@gmail.com
 
 	password: *****
@@ -27,6 +28,7 @@
 - Go to http://www.godaddy.com
 
 - Login with:
+
 	username: frankinator2
 
 	password: *****
@@ -36,6 +38,7 @@
 - Go to http://mail.google.com
 
 - Login with:
+
 	username: frankinator2.4ds@gmail.com
 
 	password: *****
@@ -44,6 +47,7 @@
 - Go to http://console.cloud.google.com/
 
 - Login with:
+
 	username: frankinator2.4ds@gmail.com
 
 	password: *****
