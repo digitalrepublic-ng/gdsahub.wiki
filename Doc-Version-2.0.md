@@ -1,7 +1,7 @@
-#Welcome to Frankinator 2 Wiki
+##Welcome to Frankinator 2 Wiki
 
 ### GCP Server Payments
-######Follow these steps below:
+#####Follow these steps below:
 
 - Go to http://console.cloud.google.com/
 
